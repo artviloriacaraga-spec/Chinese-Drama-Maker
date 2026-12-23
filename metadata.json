@@ -1,0 +1,6 @@
+{
+  "name": "Chinese Drama AI Studio",
+  "description": "Create original AI-generated Chinese dramas with storylines, characters, Mandarin and English voice synthesis, episode scripts, and a cinematic scene editor powered by Node.js, Express, and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
